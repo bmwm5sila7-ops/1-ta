@@ -1,0 +1,6 @@
+{
+  "name": "AvtoMaydon",
+  "description": "Avtomobillarni qulay sotib olish, sotish, narxlarni taqqoslash, 3D ko'rinish va interaktiv xarita platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
